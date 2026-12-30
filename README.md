@@ -2,8 +2,6 @@
 
 # Lee Seung Hee
 
-<img width="300" alt="coding-in-nature" src="https://github.com/user-attachments/assets/09aba0c4-5a38-4e94-8e69-c3ea513acbeb" />
-
 안녕하세요, 이승희입니다.  
 iOS와 백엔드를 개발하며, 배운 것과 고민한 과정을 기록합니다.
 </div>
@@ -39,6 +37,7 @@ iOS와 백엔드를 개발하며, 배운 것과 고민한 과정을 기록합니
 </details>
 
 <br />
+<img width="200" alt="coding-in-nature" src="https://github.com/user-attachments/assets/09aba0c4-5a38-4e94-8e69-c3ea513acbeb" />
 
 ---
 
