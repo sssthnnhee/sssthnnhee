@@ -37,8 +37,8 @@ iOS와 백엔드를 개발하며, 배운 것과 고민한 과정을 기록합니
 </details>
 
 <br />
-<img width="200" alt="coding-in-nature" src="https://github.com/user-attachments/assets/09aba0c4-5a38-4e94-8e69-c3ea513acbeb" />
+<img width="2000" alt="image" src="https://github.com/user-attachments/assets/24b1b1df-b91c-4e32-a98a-3f6b12b7991c" />
 
 ---
 
-<p align="center"><sub>작은 배움을 모아, 사용자가 쓰기 편한 서비스를 만들어 나가고 싶습니다. 🌼</sub></p>
+<p align="center"><sub>작은 배움을 모아, 사용자가 쓰기 편한 서비스를 만들어 나가고 싶습니다. </sub></p>
